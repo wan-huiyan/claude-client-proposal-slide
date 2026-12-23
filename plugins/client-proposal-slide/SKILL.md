@@ -19,7 +19,7 @@ description: |
   NOT for: internal documentation, code review, data analysis, building dashboards, writing READMEs,
   CI/CD setup, model debugging, unit testing, or any non-client-facing deliverable.
   Do not use for conference talks, internal retros, or wiki pages.
-version: 3.2.0
+version: 3.2.1
 dependencies:
   required:
     - frontend-design skill (for HTML generation)
@@ -73,7 +73,7 @@ Apply the language rules from `references/language-rules.md`. Remove all ML jarg
 Split proposed changes into two confidence tiers:
 
 **"Model Optimisation"** — High-confidence improvements backed by diagnostic evidence:
-- Items where analysis has already demonstrated clear value (e.g., enrollment gradient, coverage gaps quantified)
+- Items where analysis has already demonstrated clear value (e.g., a clear difference in outcomes between stages, coverage gaps quantified)
 - Include estimated implementation hours for each item
 - These are the "we know this will help" items
 
