@@ -18,9 +18,9 @@ Common activation patterns for ML/propensity projects:
 - "Data-driven decisions" without specifying which decision changes
 - Activation plans that require the client to build new infrastructure you haven't scoped
 
-## Example: Good Activation
+## Example: Good Activation (invented)
 
-> "Each morning, admissions counselors receive a prioritized outreach list — students
-> who've been accepted but haven't deposited, ranked by risk of choosing another school.
-> Instead of calling all 200 accepted students, your team focuses on the 40 most at-risk.
-> You'll know it's working when deposit rates for contacted students exceed the baseline."
+> "Each morning, the sales team receives a short list of accounts that finished a trial but
+> have not bought, ranked by risk of choosing a competitor. They call the top of the list first
+> instead of calling everyone. You'll know it's working when more of the accounts they called
+> go on to buy than before."

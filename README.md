@@ -1,5 +1,10 @@
 # Client Proposal Slide Generator
 
+> [!NOTE]
+> **Retired.** The part worth keeping, three questions for every recommendation (who acts, what changes, how we will know), is now a check in [no-ask-left-behind](https://github.com/wan-huiyan/no-ask-left-behind): `/plugin marketplace add wan-huiyan/no-ask-left-behind`, then `/plugin install no-ask-left-behind@wan-huiyan-no-ask-left-behind`.
+>
+> To build web slides, see [frontend-slides](https://github.com/zarazhangrui/frontend-slides): `/plugin marketplace add https://github.com/zarazhangrui/frontend-slides`, then `/plugin install frontend-slides@frontend-slides`.
+
 A [Claude Code](https://claude.com/claude-code) skill that turns technical analysis into stakeholder-ready HTML presentations — with business activation framing so your audience knows exactly what to do next.
 
 ![Demo slide output](docs/demo-slide.png)
@@ -45,9 +50,10 @@ The skill auto-triggers when you say things like:
 /plugin install client-proposal-slide@wan-huiyan-client-proposal-slide
 ```
 
-Or clone directly:
+Or copy install:
 ```bash
-git clone https://github.com/wan-huiyan/claude-client-proposal-slide.git ~/.claude/skills/client-proposal-slide
+git clone --depth 1 https://github.com/wan-huiyan/claude-client-proposal-slide.git /tmp/claude-client-proposal-slide
+mkdir -p ~/.claude/skills && cp -R /tmp/claude-client-proposal-slide/plugins/client-proposal-slide ~/.claude/skills/client-proposal-slide
 ```
 
 ### Cursor
@@ -57,7 +63,8 @@ mkdir -p .cursor/rules
 # Create .cursor/rules/client-proposal-slide.mdc with SKILL.md content + alwaysApply: true
 
 # Or global install
-git clone https://github.com/wan-huiyan/claude-client-proposal-slide.git ~/.cursor/skills/client-proposal-slide
+git clone --depth 1 https://github.com/wan-huiyan/claude-client-proposal-slide.git /tmp/claude-client-proposal-slide
+mkdir -p ~/.cursor/skills && cp -R /tmp/claude-client-proposal-slide/plugins/client-proposal-slide ~/.cursor/skills/client-proposal-slide
 ```
 
 ## What You Get
@@ -76,7 +83,7 @@ Each HTML file opens in a browser, screenshots for PowerPoint, or prints to PDF.
 | Without This Skill | With This Skill |
 |--------------------|-----------------|
 | Jumps straight to building | Asks who's in the room and what decision this drives |
-| "AUC improved from 0.50 to 0.96" | "The system can now distinguish between different customer segments" |
+| "AUC improved on the holdout set" | "The system can now distinguish between different customer segments" |
 | "The model will be more accurate" | "Each morning, your team gets a prioritized action list — focus on the 40 highest-risk accounts instead of calling all 200" |
 | One generic slide | Three versions + PDF tailored to audience |
 | Technical metrics as the headline | Business outcomes as the headline |
@@ -118,7 +125,7 @@ Recommendations split into high-confidence ("Model Optimisation" with hours) and
 ### Jargon Translation
 | Technical | Client-Friendly |
 |-----------|----------------|
-| "AUC improved to 0.96" | "The system can now clearly distinguish between different groups" |
+| "AUC went up" | "The system can now clearly distinguish between different groups" |
 | "features" | "signals" or "data points" |
 | "model" | "the system" or "the scoring system" |
 | "entropy reduction" | "we can now see meaningful differences where everything looked the same before" |
@@ -126,17 +133,19 @@ Recommendations split into high-confidence ("Model Optimisation" with hours) and
 <details>
 <summary>Before/After Examples</summary>
 
+*The examples below are invented.*
+
 **Before (technical):**
-> "Expanding the categorical feature from 4 to 7 categories improves proxy AUC from 0.50 to 0.96 with 62% entropy reduction."
+> "Adding more categories to the plan-stage feature raises AUC and lowers entropy."
 
 **After (client-friendly):**
-> "Today, all submitted applications are scored identically. By connecting to CRM data, the system can distinguish between applicants in review, accepted, and deposited — with dramatically different outcomes at each stage."
+> "Today, all trial accounts are scored the same. By connecting the CRM, the system can tell apart accounts that are exploring, comparing and ready to buy."
 
 **Before (no activation):**
-> "The system will produce more accurate predictions by incorporating deposit status data."
+> "The system will produce more accurate predictions by incorporating billing status data."
 
 **After (activation-focused):**
-> "Each morning, your team receives a prioritized outreach list — applicants who've been accepted but haven't converted, ranked by risk of choosing a competitor. Instead of contacting all 200, your team focuses on the 40 most at-risk."
+> "Each morning, your team receives a short list of accounts that finished a trial but have not bought, ranked by risk of choosing a competitor. They call the top of the list first instead of calling everyone."
 </details>
 
 ### Adversarial Accuracy Review
@@ -182,6 +191,7 @@ The skill enforces these checks before delivery:
 
 | Version | Changes |
 |---------|---------|
+| 3.2.1 | Retired. Added the licence file, fixed the copy-install lines, replaced the examples with invented ones |
 | 3.2.0 | Enrich trigger description, add eval suite, add composability metadata, compress verbose sections (schliff score: 64 → 90.8) |
 | 3.1.0 | Added PDF output with `@media print` page break rules, demo screenshot |
 | 3.0.0 | Brainstorming discovery phase, business activation section, frontend-design delegation |
