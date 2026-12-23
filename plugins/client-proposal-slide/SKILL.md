@@ -90,18 +90,18 @@ Define activation for every proposal item because without it, even the best anal
 
 **For each proposed improvement, define:**
 
-1. **Who acts on this?** — Name the team/role (e.g., "Admissions counselors", "IT/CRM admin"). Specify a role because if nobody specific acts, the proposal is too abstract.
+1. **Who acts on this?** — Name the team/role (e.g., "Sales team", "IT/CRM admin"). Specify a role because if nobody specific acts, the proposal is too abstract.
 2. **What changes in their workflow?** — Concrete operational shift. Not "better predictions"
-   but "counselors receive a prioritized call list each morning sorted by enrollment likelihood,
+   but "the sales team receives a prioritized call list each morning sorted by likelihood to buy,
    replacing the current alphabetical queue."
 3. **What's the trigger?** — When does this kick in? Daily report? Dashboard alert? CRM field
    update? Automated email? Be specific about the delivery mechanism.
 4. **What's the expected behavioral change?** — How will the stakeholder's actions differ from
-   today? "Instead of calling all 500 admitted students equally, focus on the 120 flagged as
-   at-risk of not enrolling."
+   today? "Instead of calling every trial account equally, start with the ones flagged as
+   at risk of not buying."
 5. **How will we know it's working?** — Observable success metric the stakeholder can track
-   themselves (not model accuracy — business KPIs). E.g., "yield rate for contacted at-risk
-   students vs. control group."
+   themselves (not model accuracy — business KPIs). E.g., "purchase rate for contacted at-risk
+   accounts vs. control group."
 
 See `references/activation-patterns.md` for common activation patterns, anti-patterns,
 and placement guidance per version (detailed/minimal/bullet-point).
@@ -127,7 +127,7 @@ Organize content into a left-to-right story flow. Use this layout because it map
 - Footer with implementation reassurances
 
 All versions must include:
-- A clear, non-technical title that captures the narrative (e.g., "Unlocking Untapped Admissions Data" not "Salesforce Feature Expansion")
+- A clear, non-technical title that captures the narrative (e.g., "Knowing Which Accounts Need a Call" not "CRM Feature Expansion")
 - Company/client branding in the header
 - A footer with implementation reassurances (single release, data validated, etc.)
 - Key statistics as large, bold callouts (detailed/minimal) or inline numbers (bullet-point)
